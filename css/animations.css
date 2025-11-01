@@ -1,0 +1,94 @@
+/* Stars Background */
+.stars-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: linear-gradient(135deg, #0c0c2b 0%, #1a1a3e 50%, #2d2d5a 100%);
+    overflow: hidden;
+}
+
+.star {
+    position: absolute;
+    background: #fff;
+    border-radius: 50%;
+    animation: starFloat linear infinite;
+    opacity: 0;
+}
+
+.star::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 70%);
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+}
+
+@keyframes starFloat {
+    0% {
+        transform: translateZ(0) scale(0.1);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateZ(1000px) scale(3);
+        opacity: 0;
+    }
+}
+
+/* Splash Text Animations */
+.splash-text {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.splash-text.animated {
+    opacity: 1 !important;
+    transform: translateY(0) scale(1) !important;
+}
+
+.splash-text.initial-state {
+    opacity: 0;
+    transform: translateY(50px) scale(0.8);
+}
+
+.splash-text:hover {
+    opacity: 0.7;
+    transform: translateY(-5px) scale(1.02);
+    text-shadow: 0 0 30px rgba(255, 255, 255, 0.5);
+}
+
+/* Skill Progress Animation */
+.skill-progress::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    animation: shine 2s ease-in-out infinite;
+}
+
+@keyframes shine {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+.splash-card {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}

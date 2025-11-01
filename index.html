@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Abdullah Al-Mahdawi - Engineering Portfolio</title>
+        
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        
+        <!-- AOS Animation Library -->
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/animations.css">
+    </head>
+    <body>
+        <!-- Stars Background -->
+        <div class="stars-background" id="starsBackground"></div>
+        
+        <!-- Content Overlay -->
+        <div class="content-overlay">
+            <!-- Navigation -->
+            <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+                <div class="container">
+                    <div>
+                        <img class="wolf-logo" src="assets/WolfLogo.gif" alt="Wolf Logo">
+                    </div>
+                    <a class="navbar-brand fw-bold splash-text" href="#home" style="opacity: 1;">ABDULLAH AL-MAHDAWI</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active splash-text" href="#home" style="opacity: 1;">HOME</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link splash-text" href="#about" style="opacity: 1;">ABOUT</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link splash-text" href="#portfolio" style="opacity: 1;">PORTFOLIO</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link splash-text" href="#contact" style="opacity: 1;">CONTACT</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+    
+            <!-- Scroll to Top Button -->
+            <div class="scroll-to-top">
+                <i class="fas fa-chevron-up"></i>
+            </div>
+    
+            <!-- Home Section -->
+            <section id="home" class="page-section">
+                <div class="container hero-content">
+                    <div class="row align-items-center">
+                        <div class="col-lg-8">
+                            <h1 class="hero-title splash-text initial-state" id="mainTitle">
+                                ABDULLAH AL-MAHDAWI
+                            </h1>
+                            <p class="hero-subtitle splash-text initial-state" id="subtitle">
+                                ARCHITECTURE BEGINS WITH IMAGINATION
+                            </p>
+                            <p class="hero-description splash-text initial-state" id="description">
+                                I am a dedicated student pursuing a Diploma of Engineering at Western Sydney University, driven by a passion for integrating technical precision with artistic innovation. My work focuses on designing modern, sustainable, and human-centred spaces that enhance the way people interact with their built environments. I aspire to contribute to the future of architecture through thoughtful design that balances functionality, creativity, and environmental responsibility.
+                            </p>
+                            <div class="mt-4 splash-text initial-state" id="buttons">
+                                <a href="#portfolio" class="btn btn-primary me-3">View My Work</a>
+                                <a href="#contact" class="btn btn-outline-light">Get In Touch</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="text-center splash-text initial-state" id="profileCard">
+                                <img class="container" src="assets/3d-city.png">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    
+            <!-- About Section -->
+            <section id="about" class="page-section">
+                <div class="container">
+                    <div class="section-header" data-aos="fade-up">
+                        <h2 class="hero-title section-title splash-text initial-state">About Me</h2>
+                        <p class="section-subtitle splash-text initial-state">Get to know my journey and skills</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-6" data-aos="fade-right">
+                            <div class="card-custom h-100">
+                                <h4 class="mb-3"><i class="fas fa-user-graduate me-2"></i>Education</h4>
+                                <div class="mb-4">
+                                    <h5>Diploma of Engineering</h5>
+                                    <ul>
+                                        <li> 2025 - Present </li>
+                                    </ul>
+                                </div>
+                                <div class="mb-4">
+                                    <h5>High School Certificate</h5>
+                                    <ul> 
+                                        <li> Graduated 2024 </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5>Certifications</h5>
+                                    <ul>
+                                        <li> Leadership Awards from - J Clare MP & J Dib MP</li>
+                                        <li> First Aid & CPR </li>
+                                        <li>  Digital Marketing</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+                            <div class="card-custom h-100">
+                                <h4 class="mb-3"><i class="fas fa-star me-2"></i>Skills & Expertise</h4>
+                                <div class="skill-item">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span> Leadership</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="90"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span>Computer literacy</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span>Project Management</span>
+                                        <span>80%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="80"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span>Creative Problem Solving</span>
+                                        <span>95%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="95"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    
+            <!-- Portfolio Section -->
+            <section id="portfolio" class="page-section">
+                <div class="container">
+                    <div class="section-header" data-aos="fade-up">
+                        <h2 class="hero-title section-title splash-text initial-state">My Portfolio</h2>
+                        <p class="section-subtitle splash-text initial-state">Projects that combine technical design with creativity</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="portfolio-item">
+                                <div class="portfolio-img">
+                                    <i class="fas fa-id-card fa-3x"></i>
+                                </div>
+                                <a href="mydesign.html">
+                                    <div class="portfolio-overlay">
+                                        <div class="text-center">
+                                            <h5>Designs</h5>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="portfolio-item">
+                                <div class="portfolio-img">
+                                    <i class="fas fa-camera fa-3x"></i>
+                                </div>
+                                <a href="PhotographyWork.html">
+                                    <div class="portfolio-overlay">
+                                        <div class="text-center">
+                                            <h5>Photography Works</h5>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-5">
+                        <div class="col-lg-12" data-aos="fade-up">
+                            <div class="card-custom">
+                                <h4 class="mb-3"><i class="fas fa-briefcase me-2"></i>Work Experience</h4>
+                                <div class="mb-4">
+                                    <h5>Priceline Pharmacy</h5>
+                                    <ul>
+                                        <li>Sales Assistant</li>
+                                        <li>Ensure professional customer service</li>
+                                        <li>Addressed and reported production or inventory issues</li>
+                                    </ul>
+                                    <small>2025</small>
+                                </div>
+                                <div class="mb-4">
+                                    <h5> EL-JANNAH PTY LTD</h5>
+                                    <ul>
+                                        <li>Assistant Supervisor</li>
+                                        <li>Provided support to team and ensured smooth daily operations</li>
+                                        <li>Collaborated on project planning and execution</li>
+                                    </ul>
+                                    <small> 2022 - 2024</small>
+                                </div>
+                                <div class="mb-4">
+                                    <h5>A&Z Barber Shop</h5>
+                                    <ul>
+                                        <li>Manager</li>
+                                        <li>Delivered professional customer service and resolved complaints effectively</li>
+                                        <li>Maintained a clean and welcoming environment</li>
+                                    </ul>
+                                    <small>2019 - 2020</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    
+            <!-- Contact Section -->
+            <section id="contact" class="page-section">
+                <div class="container">
+                    <div class="section-header" data-aos="fade-up">
+                        <h2 class="hero-title section-title splash-text initial-state">Get In Touch</h2>
+                        <p class="section-subtitle splash-text initial-state">Let's work together on your next project</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-8" data-aos="fade-right">
+                            <div class="card-custom h-100">
+                                <form id="contactForm">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <input type="text" class="form-control" placeholder="Your Name" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <input type="email" class="form-control" placeholder="Your Email" required>
+                                        </div>
+                                    </div>
+                                    <input type="text" class="form-control" placeholder="Subject" required>
+                                    <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="col-lg-4" data-aos="fade-left" data-aos-delay="200">
+                            <div class="card-custom h-100">
+                                <h4 class="mb-4">Contact Info</h4>
+                                <div class="mb-3">
+                                    <i class="fas fa-envelope me-2"></i>
+                                    <span>abdullahalmahdawi@gmail.com</span>
+                                </div>
+                                <div class="mb-3">
+                                    <i class="fas fa-phone me-2"></i>
+                                    <span>+61 XXX XXX XXX</span>
+                                </div>
+                                <div class="mb-3">
+                                    <i class="fas fa-map-marker-alt me-2"></i>
+                                    <span>Sydney, Australia</span>
+                                </div>
+                                <div class="mt-4">
+                                    <h5>Download Resume</h5>
+                                    <a href="assets/Abdullah's-Resume.pdf" class="btn-download mt-2" download>
+                                        <i class="fas fa-download me-2"></i>Download PDF
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    
+        <!-- JavaScript Libraries -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        
+        <!-- Custom JavaScript -->
+        <script src="js/main.js"></script>
+        <script src="js/animations.js"></script>
+        <script src="js/navigation.js"></script>
+    </body>
+</html>
